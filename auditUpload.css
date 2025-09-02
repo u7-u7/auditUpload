@@ -1,0 +1,496 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* 查询页面样式 */
+.search-page {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-page h2 {
+    margin-bottom: 32px;
+    color: #1f2937;
+}
+
+.search-form {
+    width: 100%;
+    max-width: 600px;
+}
+
+.search-input-group {
+    display: flex;
+}
+
+.search-input-group input {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 1px solid #d9d9d9;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+}
+
+.search-input-group button {
+    padding: 0 20px;
+    font-size: 16px;
+    border-radius: 0 8px 8px 0;
+    border: 1px solid #1677ff;
+    background: #1677ff;
+    color: #fff;
+    cursor: pointer;
+}
+
+.search-input-group button:hover {
+    background: #0958d9;
+}
+
+.error-message {
+    color: #ef4444;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.example-text {
+    margin-top: 16px;
+    color: #888;
+}
+
+/* 上传页面样式 */
+.upload-page h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #1f2937;
+}
+
+.project-info {
+    margin-bottom: 24px;
+}
+
+.project-info h3 {
+    margin: 0 0 8px 0;
+    color: #2563eb;
+    font-weight: 700;
+    text-align: left;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    row-gap: 12px;
+    column-gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.info-grid label {
+    font-weight: 600;
+    align-self: center;
+}
+
+.info-grid input {
+    padding: 8px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+}
+
+.info-grid input[readonly] {
+    background-color: #f9f9f9;
+}
+
+/* 上传明细样式 */
+.upload-details {
+    margin-top: 24px;
+}
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.details-header h3 {
+    margin: 0;
+    color: #2563eb;
+    font-weight: 700;
+    text-align: left;
+}
+
+.action-buttons button {
+    margin-right: 8px;
+    padding: 6px 12px;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.action-buttons button:hover {
+    background: #f5f5f5;
+}
+
+.items-container {
+    min-height: 100px;
+}
+
+.item-card {
+    border: 1px solid #e6e6e6;
+    background: #fff;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.item-title {
+    font-weight: 700;
+    color: #1f3569;
+}
+
+.item-actions label {
+    margin-right: 12px;
+}
+
+.item-form {
+    display: grid;
+    grid-template-columns: 120px 1fr 120px 1fr;
+    gap: 16px;
+}
+
+.item-form label {
+    font-weight: 600;
+}
+
+.item-form input,
+.item-form select {
+    padding: 6px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+}
+
+/* 时钟样式 */
+.clock-container {
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    min-height: 32px;
+}
+
+.clock-display {
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563eb;
+    background: linear-gradient(45deg, #2563eb, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.file-section {
+    margin-top: 16px;
+}
+
+.file-section label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.file-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.file-btn {
+    padding: 8px 16px;
+    background-color: #1677ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.file-btn:hover {
+    background-color: #0958d9;
+}
+
+.file-help {
+    color: #666;
+    font-size: 14px;
+}
+
+.file-list {
+    min-height: 60px;
+    max-height: 200px;
+    overflow: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 12px;
+    background: #fafafa;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    margin-bottom: 8px;
+}
+
+.file-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-name {
+    font-weight: 500;
+    color: #1f2937;
+    margin-bottom: 4px;
+}
+
+.file-details {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.file-delete {
+    margin-left: 8px;
+    border: none;
+    background: #ef4444;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.file-delete:hover {
+    background: #dc2626;
+}
+
+.empty-files {
+    text-align: center;
+    color: #9ca3af;
+    padding: 20px;
+}
+
+.empty-files .icon {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+/* 提交区域样式 */
+.submit-section {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.submit-section button {
+    padding: 8px 20px;
+    margin: 0 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#submitBtn {
+    background: #1677ff;
+    color: #fff;
+    border: 1px solid #1677ff;
+}
+
+#submitBtn:hover {
+    background: #0958d9;
+}
+
+#backBtn {
+    background: #fff;
+    color: #666;
+    border: 1px solid #d9d9d9;
+}
+
+#backBtn:hover {
+    background: #f5f5f5;
+}
+
+/* 弹窗样式 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.modal-content h3 {
+    margin: 0 0 16px 0;
+    color: #1f2937;
+}
+
+.modal-content p {
+    margin: 0 0 24px 0;
+    color: #374151;
+    white-space: pre-line;
+}
+
+.modal-actions {
+    text-align: right;
+}
+
+.modal-actions button {
+    padding: 8px 16px;
+    background-color: #1677ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.modal-actions button:hover {
+    background-color: #0958d9;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .item-form {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .details-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .action-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+/* 必填字段验证样式 */
+.required-field {
+    border-color: #ddd !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.required-field.error {
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+}
+
+.required-field.error:focus {
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+}
+
+.field-error {
+    color: #ef4444;
+    font-size: 12px;
+    margin-top: 4px;
+    display: none;
+    margin-left: 90px; /* 与label对齐 */
+}
+
+.field-error.show {
+    display: block;
+}
+
+/* 必填字段标签样式 */
+.required-label::after {
+    content: " *";
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* 项目基本信息必填字段样式 */
+.project-info .required-field {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-info .required-field.error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
+
+/* 明细项目必填字段样式 */
+.item-form .required-field {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-form .required-field.error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
